@@ -6,7 +6,7 @@ toolchain go1.27.3
 
 require (
 	cel.dev/cel-go v0.33.4
-	github.com/eclipse/paho.mqtt.golang v1.5.1
+	github.com/eclipse/paho.mqtt.golang v1.5.2
 	github.com/infinimesh/proto v1.2.1
 	github.com/jedib0t/go-pretty/v6 v6.9.2
 	github.com/spf13/cobra v1.10.2
